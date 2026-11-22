@@ -292,5 +292,5 @@ not reproduction of the original compressor's choices. A capacity error is a
 rejected edit, not permission to truncate the stream or move unrelated data.
 Byte-exact unedited builds and valid edited round trips do not by themselves
 prove every scene's runtime behaviour. The current MAME coverage and the planned
-3.1 scenario migration are described in
+future 3.x scenario migration are described in
 [the release scope](../README.md#release-scope).

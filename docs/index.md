@@ -12,8 +12,9 @@ Start with the [README](../README.md) and [contributing](../CONTRIBUTING.md).
 `make help` lists the targets. The research and release tooling of the earlier
 releases (runtime scenarios in Gens, symbol exports, the naming workflow and the
 audits) stays in earlier tagged snapshots. The
-[release scope](../README.md#release-scope) separates the current 3.0 checks
-from the full MAME migration and further test simplification planned for 3.1.
+[release scope](../README.md#release-scope) separates the checks shared by 3.0
+and 3.1 from the full MAME migration and further test simplification left for
+future 3.x work.
 
 ## Understand or change the source
 
